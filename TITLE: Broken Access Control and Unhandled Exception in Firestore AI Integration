@@ -1,0 +1,31 @@
+ROBOT.TXT*DISALLOW>
+--------------------------------------------------
+TITLE: Broken Access Control and Unhandled Exception in Firestore AI Integration
+DATE: 5/9/2026
+AUTH: ANON
+--------------------------------------------------
+
+1. TARGET URL / RESOURCE
+Firebase Firestore (v12.12.0) AI Integration Module
+
+2. IMPACT ANALYSIS
+The 'permission-denied' error indicates a failure in authorization logic which can lead to unauthorized access attempts or data unavailability for legitimate users. The subsequent 'not a function' and 'null to object' errors indicate improper error handling and type checking. This can be exploited to cause client-side Denial of Service (DoS) or reveal information about the application's internal structure and library dependencies through stack traces.
+
+3. STEPS TO REPRODUCE
+1. Initialize a Firestore client using version 12.12.0.
+2. Configure Firestore Security Rules to deny access to a specific collection used by a snapshot listener.
+3. Trigger the application logic that invokes the '@firebase/firestore' snapshot listener on the protected collection.
+4. Attempt to call the 'ai.models.get(...).generateContent' method within the same execution context or error handler.
+5. Observe the 'permission-denied' FirebaseError followed by a TypeError crash due to null reference access.
+
+4. VULNERABILITY JUSTIFICATION & SCOPE
+This vulnerability aligns with OWASP A01:2021-Broken Access Control and A04:2021-Insecure Design. The application fails to handle permission errors gracefully, and the subsequent crash (Cannot convert undefined or null to object) indicates a lack of defensive programming. This can lead to system instability and provides an attacker with insights into the underlying API architecture.
+
+5. POSSIBLE FIXES OR WORKAROUNDS
+1. Audit and update Firestore Security Rules to ensure the Principle of Least Privilege. 2. Implement robust error handling (try/catch blocks) specifically for snapshot listeners. 3. Implement defensive checks (e.g., optional chaining) to verify that 'ai.models' and the resulting model object are defined before calling methods. 4. Sanitize error messages displayed to the client to prevent information leakage.
+
+6. ROOT CAUSE ANALYSIS
+The root cause is a misconfiguration in Firestore Security Rules triggered simultaneously with a regression or API version mismatch in the AI integration library, where the code attempts to call a method on a null or undefined object returned by a failed lookup.
+
+7. VULNERABILITY TYPE
+Broken Access Control / Improper Error Handling (CWE-209 / CWE-284
