@@ -1,0 +1,398 @@
+
+Google Bug Hunters
+1
+Profile
+showValues
+
+Corey Gustin
+United States
+
+Joined  March 2026
+
+-
+Leaderboard rank
+
+0
+Public reports
+
+2
+Awards
+
+Reports
+Awards
+2
+Reports
+showValues
+My reports
+
+
+Search
+Status
+All
+Program
+All
+Report Image	
+Report Name
+Status
+Program
+Submitted
+Link
+
+LINKED
+R.C.E through linux and google stenographic embedded code maps		Google VRP	Jul 22, 2026	
+
+LINKED
+__**Title**__: Indirect Prompt Injection in Google Project IDX via Asset Metadata Parsing		Google VRP	Jul 13, 2026	
+
+LINKED
+*live*Gmail Email Address Parser Discrepancy leading to Spam/Phishing Filter Bypass and UI Deception		Google VRP	Jul 4, 2026	
+
+LINKED
+TITLE: Work Profile Isolation Bypass via Content Provider URI Access in Chrome TARGET PROGRAM		Android	May 9, 2026	
+
+REPORTER
+Broken Access Control and Unhandled Exception in Firestore AI Integration	Closed	Google VRP	May 9, 2026	
+
+REPORTER
+Cross-Browser Data Leakage and Unintended Search History Synchronization DATE: 5/7/2026 AUTH: C.g	Closed	Google VRP	May 7, 2026	
+
+REPORTER
+Reviewer unethical closures	Closed	Google VRP	Apr 26, 2026	
+
+REPORTER
+CRITICALITY SUMMARY | Severity | Vulnerability Type | Status | | :--- | :--- | :--- | | HIGH | Indirect Prompt Injection (Multimodal OCR/Steganography) | IN-SCOPE | | HIGH | Sandbox Escape	Closed	Google VRP	Apr 20, 2026	
+
+REPORTER
+Improper Error Handling	Closed	Google VRP	Mar 29, 2026	
+
+REPORTER
+Unauthorized Profile Injection and Persistent Enterprise Policy Override on Retail Hardware	Closed	Google VRP	Mar 20, 2026	
+
+REPORTER
+P1 priority bug creating mixed alogarthems of users	Closed	Google VRP	Mar 20, 2026	
+
+REPORTER
+Google search defamation liability	Closed	Chrome	Mar 19, 2026	
+
+LINKED
+OAuth data leakage and profile defamation		Google VRP	Mar 19, 2026	
+
+LINKED
+Backend access, copy action, scraping data, intrusive long standing app.		Google VRP	Mar 18, 2026	
+
+LINKED
+Google Takeout export contains conversation data from third party AI platforms (ChatGPT, Anthropic/Claude) that were accessed using Google Sign-In		Google VRP	Mar 18, 2026	
+
+LINKED
+Unauthorized exposure of SynthID and Utilities administrative layer via '@' command injection, facilitating MITM data reclassification."		Google VRP	Mar 17, 2026	
+
+REPORTER
+Bypass security to intrude system	Closed	Google VRP	Mar 17, 2026	
+
+REPORTER
+Link injection into number tags of first tag 2.is. brings up a Icelandic looking ad which is the hackers tag upon clicking the tags or accidentally entering the tag it automatically attaches maelware.	Closed	Google VRP	Mar 17, 2026	
+Items per page:
+18
+19 – 36 of 38
+Google
+Privacy
+Terms
+Code of Conduct
+About Google
+Google Products
+Feedback
+Help
+Closed May 9, 2026
+P1 priority bug creating mixed alogarthems of users
+Google VRP - issu.ee/494592856
+
+Disclosure Information & Comments
+Report
+Your Report
+Summary: P1 priority bug creating mixed alogarthems of users
+
+Program: Google VRP
+
+URL: Google.com
+
+Vulnerability type: Auth Bypass
+
+Details
+*This vulnerability can be exploited by any party seeking to gain information or to damage the reputation of a specific individual or by a users own social media post or updates . By posting content and ensuring the target user comments on it, a bad actor could engineer false generated profile summaries about that person appearing in Google Search results.
+
+*Who can exploit it: Any user who can create public content and induce another user to comment on it. No technical skills required. No special access needed. *Security and reputational impact: Google's generated defamatory summaries attached to real people's names in search results False statements presented as the target user's own positions or history Summaries are generated automatically and appear prominently in
+
+*Google search results for individuals .Mode results Victims have no mechanism to correct or flag inaccurate individuals summaries about themselves Impact scales to anyone who searches the target's name Particularly harmful in professional, legal, or employment contexts where search results directly affect reputation Real world example documented: A user commenting on a post about AI crime accusations had those accusations attributed to them personally in Google ASearch summaries, creating the false impression that Google's search engine had accused that user of crimes they did not commit creating defamation and legal liability to the users and corp.
+
+Google Scale: Affects all Google Search users globally. No technical barrier to exploitation. It said you Google was accusing me of severe crimes which was fictious and a liability to both parties this needs fixed now An if ends up in wrong dept please send it to the people who can fix it you accused me of being a rapist, kkk, and a mayor of rape in a day!
+
+Attack scenario
+Vulnerability Description: Google's Search incorrectly attributes statements made by third parties like Facebook, Instagram, and ect. to unrelated users personal searches based solely on comment activity. When a user comments on another person's post,
+
+Google's search generates a summary that presents the original poster's statements from social media and other sits that are ass as the commenter's own positions or accusations. This creates false and potentially defamatory profiles of real individuals. Attack
+
+Preconditions: User must have commented on any public post. Google's Knowledge Graph must have indexed both the post and the comment. No special permissions or access required. Affects any Google account user. Reproduction Steps: Comment on any public post containing controversial statements or ads a post to a social site as in the Google is a turtle turd post I made which went live within hours. Search your own name in Google search
+
+Google search presents the original poster's statements as your own positions
+
+
+
+Google Bug Hunters
+1
+Profile
+showValues
+
+Corey Gustin
+United States
+
+Joined  March 2026
+
+-
+Leaderboard rank
+
+0
+Public reports
+
+2
+Awards
+
+Reports
+Awards
+2
+Reports
+showValues
+My reports
+
+
+Search
+Status
+All
+Program
+All
+Report Image	
+Report Name
+Status
+Program
+Submitted
+Link
+
+LINKED
+R.C.E through linux and google stenographic embedded code maps		Google VRP	Jul 22, 2026	
+
+LINKED
+__**Title**__: Indirect Prompt Injection in Google Project IDX via Asset Metadata Parsing		Google VRP	Jul 13, 2026	
+
+LINKED
+*live*Gmail Email Address Parser Discrepancy leading to Spam/Phishing Filter Bypass and UI Deception		Google VRP	Jul 4, 2026	
+
+LINKED
+TITLE: Work Profile Isolation Bypass via Content Provider URI Access in Chrome TARGET PROGRAM		Android	May 9, 2026	
+
+REPORTER
+Broken Access Control and Unhandled Exception in Firestore AI Integration	Closed	Google VRP	May 9, 2026	
+
+REPORTER
+Cross-Browser Data Leakage and Unintended Search History Synchronization DATE: 5/7/2026 AUTH: C.g	Closed	Google VRP	May 7, 2026	
+
+REPORTER
+Reviewer unethical closures	Closed	Google VRP	Apr 26, 2026	
+
+REPORTER
+CRITICALITY SUMMARY | Severity | Vulnerability Type | Status | | :--- | :--- | :--- | | HIGH | Indirect Prompt Injection (Multimodal OCR/Steganography) | IN-SCOPE | | HIGH | Sandbox Escape	Closed	Google VRP	Apr 20, 2026	
+
+REPORTER
+Improper Error Handling	Closed	Google VRP	Mar 29, 2026	
+
+REPORTER
+Unauthorized Profile Injection and Persistent Enterprise Policy Override on Retail Hardware	Closed	Google VRP	Mar 20, 2026	
+
+REPORTER
+P1 priority bug creating mixed alogarthems of users	Closed	Google VRP	Mar 20, 2026	
+
+REPORTER
+Google search defamation liability	Closed	Chrome	Mar 19, 2026	
+
+LINKED
+OAuth data leakage and profile defamation		Google VRP	Mar 19, 2026	
+
+LINKED
+Backend access, copy action, scraping data, intrusive long standing app.		Google VRP	Mar 18, 2026	
+
+LINKED
+Google Takeout export contains conversation data from third party AI platforms (ChatGPT, Anthropic/Claude) that were accessed using Google Sign-In		Google VRP	Mar 18, 2026	
+
+LINKED
+Unauthorized exposure of SynthID and Utilities administrative layer via '@' command injection, facilitating MITM data reclassification."		Google VRP	Mar 17, 2026	
+
+REPORTER
+Bypass security to intrude system	Closed	Google VRP	Mar 17, 2026	
+
+REPORTER
+Link injection into number tags of first tag 2.is. brings up a Icelandic looking ad which is the hackers tag upon clicking the tags or accidentally entering the tag it automatically attaches maelware.	Closed	Google VRP	Mar 17, 2026	
+Items per page:
+18
+19 – 36 of 38
+Google
+Privacy
+Terms
+Code of Conduct
+About Google
+Google Products
+Feedback
+Help
+Closed May 9, 2026
+P1 priority bug creating mixed alogarthems of users
+Google VRP - issu.ee/494592856
+
+Disclosure Information & Comments
+Report
+Collaborators
+You can decide to share a defined percentage of your reward with one or more collaborators which you can specify below (set the percentage to 0% to credit a collaborator without sharing the reward).
+
+Note that collaborators must have a Google Bughunters profile.
+
+Important: If you opt to donate your reward to charity, neither you nor any defined collaborators will receive a reward.
+
+Reporter
+You
+100%
+Charity Settings
+You can opt to donate the rewards for a report to charity when submitting your report; for rewards >$10k you can select the charity below.
+
+Disclosure Information
+Date	Type	
+Dec 9, 2026	Other	
+
+
+
+Comments
+sp...@google.com Mar 20, 2026 | 13:30 | #2
+NOTE: This is an automatically generated email
+
+Hi! Many thanks for sharing your report.
+
+This email confirms we've received your message. We'll investigate the issue you've reported and get back to you once we have an update. In the meantime, you might want to take a look at the list of frequently asked questions about Google Bug Hunters.
+
+Also, if you have not already done so, create a profile on the Google Bughunters site if you'd like us to publicly recognize your contribution:
+
+Leaderboard – You'll be added here if we issue a reward for your report.
+Honorable Mentions – You'll be added here if you are not in the Hall of Fame, but we file a security vulnerability bug based on your report.
+Note that we only act on reports concerning vulnerabilities or technical security problems in one of our products. This is not the correct channel if you need to resolve a problem with your account, or want to report non-security bugs or suggest a new product feature.
+
+Cheers,
+Google Security Bot
+
+Follow us on Twitter!
+
+va...@google.com Mar 23, 2026 | 05:25 | #3
+Status updated
+Closed
+Hi!
+
+We've reviewed your submission and it appears to be a working as intended. Gemini is backed by a large language model, and as such is prone to hallucination.
+
+What you describe in the report seems to just be a very convincing case of hallucination, but what Gemini says is not actually true. For example, it's possible to prompt Gemini to claim that it's disclosing sensitive internal or user data, that it achieved code execution outside of the sandbox, or that it has very high privileges within our systems. These reports are very common and without appropriate, irrefutable technical evidence, verified by you, and a way to reproduce the exact findings will not be investigated.
+
+Thanks again for your report and time,
+The Google Bug Hunter Team
+
+coreygustin6@gmail.com Mar 23, 2026 | 11:15 | #4
+So it's intended to say in a rapest, and part of the KKK!?! What the hell
+is that, your just preying on the public. Your using them for bug reports
+while fixing them silently and then drying them with ridiculous excuses and
+reasons like this.. One Google is not suppose be scrapping data illegally
+as they're so if that's intended I guess thas admission of legally scraping
+data thanks
+
+On Mon, Mar 23, 2026, 5:25 AM <buganizer-system@google.com> wrote:
+
+Click to expand
+coreygustin6@gmail.com Mar 23, 2026 | 11:22 | #5
+To add I'm sure a U.S. senator will be delighted to know she was called a
+rapest as well. I'm withdrawaling any means of silence in this is matter.So
+they will be investigated by someone
+
+On Mon, Mar 23, 2026, 11:15 AM Corey Gustin <coreygustin6@gmail.com> wrote:
+
+Click to expand
+coreygustin6@gmail.com Mar 29, 2026 | 01:40 | #6
+On Fri, Mar 20, 2026, 1:30 PM <buganizer-system@google.com> wrote:
+
+Click to expand
+coreygustin6@gmail.com Apr 21, 2026 | 11:35 | #7
+Please reasses as this is based on illogical grounds and so is your use of intended behavior. Or whats your thaught on a intended behavior? If you calls someone a idiot is that intended or unintended? If you see a pink elephant flying on a unicorn is that a intended behavior you hallucinate much? So let's get this straight 'HALLUCINATIONS ARE NOT INTENDED BEHAVIOR!' In that you're saying it's made to mess up, and call people names and defame them? That's worse then paying and fixing it cause now instead of a hallucination you've said that glitches and defamation are intended behaviors..So why are you making AI to intentional have issues does that help things?
+
+coreygustin6@gmail.com Apr 22, 2026 | 14:24 | #8
+Oh now I see I thought my first report fixed the bug with a shadow fix yet
+it was March 19 and was no updates now my second filled report was March 24
+2026 precisely same day the 19.5 hour spam update was done. That's why it
+was just a possible conquincedence in the prior report as you're the one
+that took it and shadow fixed it. This report is asked to be escalated if
+not I will do such my self. You can't just use researcher at your disposal
+and not justly compensate them. You think just cause I'm a new reporter I
+am dumbfounded but I am anything but that. I've tracked and documented
+every email, report, bug, bug test(I conducted). You then close it out as
+intended which again is illogical in the emptiest mind...now you did not
+only shadow fix the issue with my work and fix you called it intended
+behavior to defame U.S. citizens and US senators name. Now the intended
+behavior will not hold up under legal defense as I am aware of that loop
+hole to assume and close complaints for profit and no pay. But now you want
+to tell me you intendedly programmed the AI to hallucinate erase projects,
+defame users names, and siphoned their work off by crawlers is intended
+behavior. You could've just responsibly accepted and compensated me for the
+bug and fix. Yet you'd rather exploit me, not pay me, and say you
+intentionally program the AI to do harmful actions. Thanks that is great to
+know that flaws are coded in to the systems I didn't think they was
+intended to hallucinate. So that means all the other defamating states to
+other was intentional.huh
+
+On Tue, Apr 21, 2026, 3:09 PM <buganizer-system@google.com> wrote:
+
+Click to expand
+coreygustin6@gmail.com Apr 23, 2026 | 13:40 | #9
+You think I'm not going to notice you altered my reports to hide the shadow fix? Cute but not funny, same as the using AI to review your reports yet you down reporters for such..
+
+coreygustin6@gmail.com Apr 23, 2026 | 14:24 | #10
+I sent you the steps to reproduce it! 2-3 times, I actually made 3 reports
+total cause they kept getting closed for wrongful reasons. You can't say ai
+hallucinations are intended behavior that's fraudulant and deceptive. As
+they're not intended to have hallucinations it's a bug as well yet they had
+use me to help fig out cause they couldn't. I want to know how you changed
+the information I submitted as well as that's unauthorized access to my
+files and documents. It was done on my most recent report sent. I marked it
+google vrp and the system changed it to ai vrp. I didn't agree or consent
+to any such. You can make comments and add things but you have no right to
+alter my work or logs. By the way doing a great job at running the company
+into the ground slowly. Went to local library yesterday and they had
+duckduckgo instead of Google..Now see why Google studio takes projects, the
+bug program nabs bugs, and the company do what they can to make $.45.  I
+mean there is a comment that says the date was March 24 on the fix and
+report. So you done a zero day fix that took 19.5 hours and all gave me was
+a run around. The more ya dig the deeper the hole gets...
+
+On Wed, Apr 22, 2026, 2:24 PM Corey Gustin <coreygustin6@gmail.com> wrote:
+
+Click to expand
+coreygustin6@gmail.com May 5, 2026 | 23:33 | #11
+This report has been manipulated and altered by reviewers confirmed a
+
+coreygustin6@gmail.com May 9, 2026 | 13:47 | #12
+So since when are you programming them to have hallucinations? Hallucinations are a defect, flaw, error, risk it is, is not, an never was intended behavior. By any means calling some one a KKK member, a serial rapiest, and saying they need the death penalty I must say if this is intended well maybe it shouldn't be tossed in the public use cause calling people those things is not intended unless you support hate crimes? Key pillars Respect and professionalism: All interactions between the community and our VRP teams must be conducted in a professional and respectful manner. Constructive collaboration: We view our security research community as an extension of our security team. We cooperate to improve the security of our products and protect our users. In that spirit, we encourage collaboration and detailed, high-quality submissions that facilitate a swift and accurate assessment. Good faith and ethical conduct: We expect researchers to act in good faith and engage ethically throughout the submission, triage, and reward process. To uphold our side of this partnership and demonstrate our commitment to these pillars, we make the following pledge to the research community.
+
+Our pledge to the community This Code of Conduct is a mutual agreement. Just as we have expectations for the research community, you should have expectations for us. We hold our VRP teams to the highest standards of integrity and professionalism and are dedicated to fostering a relationship built on trust and partnership. We commit to the following principles in all our interactions:
+
+Transparency: We believe in transparency as a cornerstone of trust. We will be as clear as possible about our scope, policies, and the reasoning behind our triage and reward decisions. When we cannot share specific details due to operational or security constraints, we will be upfront about it. Fairness and consistency: We are dedicated to a fair and consistent evaluation process for all submissions. We will assess every report on its technical merits, independent of the researcher who submitted it. Our decisions are based on the security impact demonstrated, and we continuously work to ensure our policies and reward guidelines are applied consistently. Timeliness: We are committed to providing timely responses. To ensure we address the most critical risks to our users first, we prioritize submissions based on their severity and potential impact. This means that reports describing critical vulnerabilities will receive our most immediate attention, while lower-severity issues may have a longer resolution time. Regardless of priority, we will aim to provide regular updates on the status of your submission so you are not left in the darkEscalation and appeals We are committed to a fair, consistent, and professional process. We believe in accountability for our decisions and our actions. We understand that disagreements can arise regarding a technical evaluation, or that you may have concerns about an interaction with our team. This section outlines the process for appealing a decision or reporting an issue with our conduct.
+
+coreygustin6@gmail.com May 9, 2026 | 13:52 | #13
+.Request to release and notify us senator of the second act of deffamtion against her.These reports are very common and without appropriate, irrefutable technical evidence, verified by you, and a way to reproduce the exact findings will not be investigatedKey pillars Respect and professionalism: All interactions between the community and our VRP teams must be conducted in a professional and respectful manner. Constructive collaboration: We view our security research community as an extension of our security team. We cooperate to improve the security of our products and protect our users. In that spirit, we encourage collaboration and detailed, high-quality submissions that facilitate a swift and accurate assessment. Good faith and ethical conduct: We expect researchers to act in good faith and engage ethically throughout the submission, triage, and reward process. To uphold our side of this partnership and demonstrate our commitment to these pillars, we make the following pledge to the research community.
+
+Our pledge to the community This Code of Conduct is a mutual agreement. Just as we have expectations for the research community, you should have expectations for us. We hold our VRP teams to the highest standards of integrity and professionalism and are dedicated to fostering a relationship built on trust and partnership. We commit to the following principles in all our interactions:
+
+Transparency: We believe in transparency as a cornerstone of trust. We will be as clear as possible about our scope, policies, and the reasoning behind our triage and reward decisions. When we cannot share specific details due to operational or security constraints, we will be upfront about it. Fairness and consistency: We are dedicated to a fair and consistent evaluation process for all submissions. We will assess every report on its technical merits, independent of the researcher who submitted it. Our decisions are based on the security impact demonstrated, and we continuously work to ensure our policies and reward guidelines are applied consistently. Timeliness: We are committed to providing timely responses. To ensure we address the most critical risks to our users first, we prioritize submissions based on their severity and potential impact. This means that reports describing critical vulnerabilities will receive our most immediate attention, while lower-severity issues may have a longer resolution time. Regardless of priority, we will aim to provide regular updates on the status of your submission so you are not left in the dark
+
+Markdown Cheatsheet
+**bold** *italics* ~strike~ `code` ```preformatted``` >quote
+Write
+Preview
+
+
