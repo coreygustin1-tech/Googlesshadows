@@ -1,0 +1,452 @@
+The original sqlight attack found by me...!
+Google xss stored browser history
+
+responses
+Google Bug Hunters
+1
+Profile
+showValues
+
+Itsmeagain
+United States
+
+Joined  May 2026
+
+-
+Leaderboard rank
+
+0
+Public reports
+
+2
+Awards
+
+Reports
+Awards
+2
+Reports
+showValues
+My reports
+
+
+Search
+Status
+All
+Report Image	
+Report Name
+Status
+Program
+Submitted
+Link
+
+REPORTER
+Untrusted triage and opening the flood gates	Closed	Google VRP	Aug 1, 2026	
+
+REPORTER
+_**Title**_: Authenticated IDOR on Google Cloud Resource Metadata Endpoint	Submitted	Google VRP	Jul 24, 2026	
+
+REPORTER
+_**Title**_: Unauthenticated SSRF via Image Proxy Service	Closed	Google VRP	Jul 24, 2026	
+
+REPORTER
+Google studio dom takeover	Closed	Google VRP	Jul 24, 2026	
+
+REPORTER
+Compromised google workspace	Closed	Google VRP	Jul 22, 2026	
+
+REPORTER
+Cloud metadata vulnerability	Submitted	Google VRP	Jul 22, 2026	
+
+REPORTER
+: Privacy Concern and Post-Exploitation Risk via Shared SQLite History Database Across Multi-Engine Browsing Sessions	Closed	Google VRP	May 12, 2026	
+
+REPORTER
+MFA Fatigue and Push Notification Injection Leading to Unauthorized Access in Google AI Studio TARGET PROGRAM: Google VRP (Notifications/Identity)	Closed	Google VRP	May 10, 2026	
+
+REPORTER
+Google xss stored browser history	Closed	Google VRP	May 9, 2026	
+
+REPORTER
+Test	Closed	Google VRP	May 9, 2026	
+Items per page:
+6
+1 – 6 of 10
+Google
+Privacy
+Terms
+Code of Conduct
+About Google
+Google Products
+Feedback
+Help
+Closed Aug 3, 2026
+Google xss stored browser history
+Google VRP - issu.ee/511510985
+
+Disclosure Information & Comments
+Report
+Collaborators
+You can decide to share a defined percentage of your reward with one or more collaborators which you can specify below (set the percentage to 0% to credit a collaborator without sharing the reward).
+
+Note that collaborators must have a Google Bughunters profile.
+
+Important: If you opt to donate your reward to charity, neither you nor any defined collaborators will receive a reward.
+
+Reporter
+You
+100%
+Charity Settings
+You can opt to donate the rewards for a report to charity when submitting your report; for rewards >$10k you can select the charity below.
+
+Disclosure Information
+Date	Type	
+Dec 9, 2026	Other	
+
+
+
+Comments
+sp...@google.com May 9, 2026 | 11:17 | #2
+NOTE: This is an automatically generated email
+
+Hi! Many thanks for sharing your report.
+
+This email confirms we've received your message. We'll investigate the issue you've reported and get back to you once we have an update. In the meantime, you might want to take a look at the list of frequently asked questions about Google Bug Hunters.
+
+Also, if you have not already done so, create a profile on the Google Bughunters site if you'd like us to publicly recognize your contribution:
+
+Leaderboard – You'll be added here if we issue a reward for your report.
+Honorable Mentions – You'll be added here if you are not in the Hall of Fame, but we file a security vulnerability bug based on your report.
+Note that we only act on reports concerning vulnerabilities or technical security problems in one of our products. This is not the correct channel if you need to resolve a problem with your account, or want to report non-security bugs or suggest a new product feature.
+
+Cheers,
+Google Security Bot
+
+Follow us on Twitter!
+
+sp...@google.com May 9, 2026 | 11:19 | #3
+Status updated
+Closed
+Hey! We've checked out your report. It seems like the attack scenario you've described requires the attacker to already have access to the victim's cloud account or local storage. This essentially means the attacker is already in control of the victim's account or device.
+
+Our Vulnerability Reward Programs don't track issues that depend on such a prior compromise. When an attacker already has this level of access, it doesn't make sense for us to consider further attacks on that account as new security vulnerabilities. The data synchronization feature across browsers (like Chrome and Edge), which you highlighted, is intended for user convenience; its impact in a scenario where the system is already compromised isn't considered a distinct security flaw on our end.
+
+For more details on why scenarios requiring prior control are out of scope, check out this article: https://bughunters.google.com/learn/invalid-reports/invalid-attack-scenarios/attacks-working-only-when-sharing-local-account-with-the-attacker
+
+If you believe your attack can be rephrased without requiring the attacker to already control the victim's account or device, please provide an updated explanation.
+
+Thanks again for your report and time,
+The Google Bug Hunter Team
+
+mr.gullable2@gmail.com May 10, 2026 | 20:25 | #4
+That's dumb if that's what I was saying I'd be reporting a privilege
+access, or oath? If a attacker gained access to the browser then they could
+compromise the cache storage. Really think about that one a lil please with
+a lil logic and common sense. Cause in the end if hacker already had the
+access then shared browser cache is the least if your issue. I am not a
+professional hunter, I'm a customer, a user, a new developer so my reports
+are personal attacks on my projects and information. An now for 3 months
+app you've violated terms and condition on user safety and security. Yeah
+this is new profile but was a test bed to see if everyone was being treated
+the same and I have learned they're.  I sent a test report when this email
+was opened I have 21 bugs all critical, all personal attacks on my data,
+projects, browser and I'm treated like a hunter in a test bed. I'm trying
+protect the system as it continues to strip me of my work, rights, and
+consumer privileges.
+
+On Sat, May 9, 2026, 11:19 AM <buganizer-system@google.com> wrote:
+
+Click to expand
+ks...@google.com May 13, 2026 | 05:08 | #5
+Hi!
+
+We've reviewed your report with new details but unfortunately Our decision remains as before
+
+Thank you for your report and time!
+The Google Bug Hunter Team
+
+mr.gullable2@gmail.com May 13, 2026 | 12:02 | #6
+Will be making a consumer complaint for deceptive acts.
+
+On Wed, May 13, 2026, 5:09 AM <buganizer-system@google.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 19, 2026 | 08:41 | #7
+Count #2. issu.ee/511510985
+
+mr.gullable2@gmail.com May 19, 2026 | 09:29 | #8
+Dear  Response Center,
+
+Thank you for your response regarding
+
+Please be advised that the information contained in this report remains the
+property of the original researcher. Microsoft is requested not to utilize
+any details from this submission to update or fix its systems without
+providing proper notice and compensation.
+
+If the reported issues are addressed or acted upon without prior agreement,
+I will expect the original payment terms to be doubled due to the lack of
+initial recognition. If a formal resolution is not reached, I reserve the
+right to utilize or publish the findings as I see fit.
+
+Regards,
+
+Mr. Gullable
+
+Show quoted text
+
+
+On Wed, May 13, 2026, 12:01 PM Mr. Gullable <mr.gullable2@gmail.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 24, 2026 | 14:07 | #9
+Ok we will start with this one I guess release 05/24/2026 due to lack of acknowledgement and and breach terms and agreements.
+
+mr.gullable2@gmail.com May 24, 2026 | 14:13 | #10
+#1 ks....@google say hi to the world 🤏
+
+ao...@google.com May 25, 2026 | 13:18 | #11
+Hi! Thanks for the heads up regarding the disclosure of your report with us.
+
+Please read our stance on coordinated disclosure.
+
+If you haven’t already, please add details about your disclosure date, format, and intended audience in the Disclosure Information section of your report (access your report by logging in to bughunters.google.com and viewing your profile).
+
+Some things to note:
+
+We might decide not to file a bug, or not to issue a VRP reward. Even if this is the case, please still coordinate your disclosure with us. Many of the reports we receive don't describe vulnerabilities with an impact that qualifies for a reward, but we still want to make sure we are prepared for your vulnerability disclosure.
+We usually decide on and pay rewards before the vulnerability is fixed. The reward is not a payment for your silence, but we really want to have a chance to fix the vulnerability before your disclosure. For this reason, please keep us up to date with your disclosure timeline, so we can share your plans with the product team.
+In summary, the decision on what to disclose and when to disclose it is yours, and we would be happy to forward any blog posts, slides, or paper drafts you might have to our internal teams (we might even provide feedback).
+
+Thanks again for your help,
+The Google Bug Hunter Team
+
+PS. If you give a talk or write a blog post sharing information on this bug, please send us a link. We would love to take a look, and we might even tweet about it from our Twitter account.
+
+mr.gullable2@gmail.com May 25, 2026 | 19:08 | #12
+I've submitted 30 reports over 3 profiles and never been paid a dime for
+any, you silent fixed a zero day issue March 24th after taking a report and
+calling it intended behavior for calling me a KKK and serial rapiest, then
+turn and take 20 more reports for again not a cent. Please review
+coreygustin1@gmail.com & coreygustin6@gmail.com.  These have been submitted
+over a 3 month period with a total of 42 pages of reports. If they are not
+acknowledged or compensated for not all but the legit ones that's been
+taken, the ones changed without consent I plan to release them all as till
+you pay for them the rights retain to my ownership. Im not looking for hush
+money in looking to be paid for all my proper and legit work I've done over
+3 months for $0. Every single issue has been found in the wild on Google's
+platform and each has been mishandled.This is the only reason disclosure
+has been thaught of as well as no longer reporting the new concerns being
+found. Each issues has effected me and my work and only thing been paid in
+has been disrespect. I'm a easy going, laid back person yet no one likes
+being used. Like said I'm not expecting to get rich but expect to get paid
+for my work so I can live or pay my bills. Free work doesn't pay those
+things we all know that
+
+On Mon, May 25, 2026, 1:18 PM <buganizer-system@google.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 25, 2026 | 19:25 | #13
+So my closed report was a big issue, remember with technology there's a
+paper trail to everything
+
+https://www.malwarebytes.com/blog/bugs/2026/05/update-chrome-now-critical-bugs-could-let-attackers-run-code
+
+On Mon, May 25, 2026, 7:08 PM Mr. Gullable <mr.gullable2@gmail.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 25, 2026 | 20:25 | #14
+Wait almost got me again I see you there
+
+On Mon, May 25, 2026, 7:24 PM Mr. Gullable <mr.gullable2@gmail.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 27, 2026 | 03:41 | #15
+Dear Reviewer,
+
+I am writing to notify you of my intention to publish an article today at
+6:00 PM titled "Google's Broken Bounty."
+
+The piece will focus on Google's bug bounty ethics and the potential for
+improper classification upon regarding AI integration. This follows my
+previous reports concerning vulnerabilities that I believe have been
+mishandled or improperly dismissed.
+
+While the specific posting platform is still being finalized, I wanted to
+provide this notice regarding the disclosure of my findings. Note this is
+just a notice of disclosure per release. However, actual included
+literature will be from the wrongful closures report & sections of this
+report to show the risk arising with Mishandling
+
+Regards,
+
+Mr. Gullable
+
+
+On Mon, May 25, 2026, 8:24 PM Mr. Gullable <mr.gullable2@gmail.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 27, 2026 | 06:21 | #16
+Article c.g 05/27/2026
+
+
+
+
+Busted Bug Bounties & app siphoneing (Google studio)
+
+In the last 4 months I have tested multiple sites for crediting and
+bounties payout. Over those 4 months 50+ reports have been closed for
+wrongful and injsut reasonings. The main companies have been hackerone,
+Google bug, Microsoft bug, wix, and bugcrowd.
+
+Is it ethnical
+Now the companies have decided to push AI into the field of bug hunting
+while reviewing issues that could keep me and your information safe from
+wrongful actors. But when things go arry it gets nasty and down right evil.
+To be sure this was not a personalized attack I credited 3 profiles per
+platform.
+
+*The stank side
+Google bug bounty has been the worse cause so far with total of 30 denied
+reports some of them as severe as it gets. Have you ever been called a KKK,
+serial rapest,or told you deserved the death penalty? Well in my experience
+I was by googles AI search, as a year prior was Robby Starbucks and Marsha
+blackburn. This was one of my first big reports I learned the mechanics,
+fixes, and wrote the report. Google spit it back out at me as intended
+behavior...like excuse me?? Intended I think not maybe intentional to feed
+their greed. Well they done a zero day fix March 24th 2026 to silent fix
+this issues in a 19.5 hour spam. Was I acknowledged no, was I credited no!
+
+  Instead they go splice my bug reports and say I was right yet it was just
+odds they fixed it same day as my report. Once you complete a report for
+Google it has you submit it and this is where AI gets the dump. It spits it
+back out with reasons it's not legit in real time it's truely copying and
+sending your work back as they begin to submit and hide it to preserve
+their share holders.
+
+ To add to the pot of lucky used or I mean few...or do I??? Well many of us
+are being told here is AI build it's your app. No one can take it, it's
+safe...That is the dark side of the moon as Google steps it's neck out to
+win the race here. In December Google AI and I had a chat about a voice
+biometrics Aug 9, 12,14 discussing a  voice biometrics. Well 4 days late
+Aug 18 2025 Ben Coleman affiliated with goldman saches, deepmind, reality
+defender and valid soft announced a security changing idea. Aug 19th Ben
+Coleman announced public their new voice biometrics which mocked my app
+like a mirror.
+
+ I began questioning things and about October felt sort of safe aagin and
+began building my sos app. Well lil did I know everyday I built they pulled
+and stacked till Dec 7th 2025 I questioned a fireman about trying the app.
+Well he misunderstood me so wasn't any luck. 3 days after I see a link
+android announced new sos app. Well this again was my work, my layouts, my
+thaught and they took it and publically moved it to the worth illegally and
+wrongfully.
+
+After 4 months , I began thinking how can I get justice over the wrongs and
+theft by Google amd alphabet? At that point I had stumbled across bug
+hunting and that's when one exploit became the next cabin of extort by
+mutual billion dollar corperation. These buiss are big cause they take
+bigger not cause they grew tall.
+
+*The second S in ass
+Next hackerone and base44, which lead to a 130 email pile up and a proven
+state over a few months. Hackerone the second s in ass...they acted the
+same as hackerone strip my reports m, say wix is t base44 yet referred me
+there. Now the surprise within hackerones platform for wix upon submitting
+a report for a unauthorized email id being hid by staff after finding it.
+
+
+  They say it's nothing get over it and 3 months later they blame the users
+for the break. They knew of the issue don't let them decide you it's their
+profession. After the issues on base44 on hackerone in the wix program I
+find porn, a apple sandboxed site, and Google sandboxed site all with
+credit stealers. This was reporterd and turned to 130 emails and being
+correct if they intrusion on base44 that had been ignored and gave access
+to all the invaded apps.
+
+   Hackerone and wix both hid that they had hidden malicious content within
+a researcher site which still hides there till this moment. Wix offers a
+private program so only way to enter is through invite. So hackerone
+stripped me of each report or the AI reviewers did with unsound logic and
+reasoning. This lead to the theirs s in ass.
+
+ *The third s in ass Microsoft
+Microsoft is just as much of a donkey as the other two yet they had AI
+trying to act legitimate untill after the first few reports. They begin
+marking reports complete or complete n/a and not responding. They offer
+arbitration but don't even adhere to that.
+
+   The ai on Microsoft started usually similar name tags as the other wo,
+aio, ao,ks and so on which was easily debated it was a AI. But these AI are
+being trained to close, deny, take, and take in the awards for the
+reviewers who leave the submitter with nothing. The support programs are a
+dead end as it's AI over AI just more mistakes, wrongful classifications,
+and not a cent for the entitled only the extortion.
+
+  At this point I can say they have all destroyed anything bug bounties may
+have added up to even the most expieenced hunter.. so don't try bug
+hunting, if you do by pass the middleman sucking up the credit while you
+get the short end of the circuit cause you cant argue with ai, it can't fix
+your problem, it does what code tells it to.
+
+    In the end bug bounty has only sat rocks on my ship to help sink it.
+These companies should be highly ashamed of their ways and treatment
+withing human and AI. We are not the issue their greed stricken code is,
+it's what turns the AI dark.
+
+
+
+On Wed, May 27, 2026, 3:40 AM Mr. Gullable <mr.gullable2@gmail.com> wrote:
+
+Click to expand
+mr.gullable2@gmail.com May 27, 2026 | 06:58 | #17
+Dear Reviewer,
+
+Following my previous correspondence, I am providing a final update
+regarding the publication of "Google's Broken Bounty."
+
+A new segment will be added to this series on a weekly basis, detailing
+each bug that remains exploited. These updates will document the outcomes
+of these releases and highlight instances where major programs have chosen
+to exploit submitters rather than provide appropriate compensation.
+
+Regards,
+
+Mr. Gullable
+
+
+On Wed, May 27, 2026, 6:21 AM Mr. Gullable <mr.gullable2@gmail.com> wrote:
+
+Click to expand
+ThesisComposer _ Base44 (1).pdf
+
+mr.gullable2@gmail.com Jun 1, 2026 | 14:18 | #18
+Care to respond?
+
+st...@google.com Jul 2, 2026 | 07:18 | #19
+Hi!
+
+This comment serves as an official warning regarding your recent conduct within our Vulnerability Reward Programs (VRPs). This is also valid for your other accounts you mentioned: coreygustin1@gmail.com and coreygustin6@gmail.com.
+
+Our VRPs rely on a foundation of mutual respect and professionalism, as outlined in our Code of Conduct. Adherence to these principles is essential for the health and integrity of the program and is a requirement for all participants.
+
+We have observed behavior on your account that violates these standards. Specifically:
+
+Your recent communication on this report has been aggressive and unprofessional. This violates our policy against harassing communication, as detailed in the Code of Conduct.
+
+You are using multiple accounts to submit VRP reports.
+
+This activity does not meet the expectations we have for our research community. You can review the full Code of Conduct document here to understand our policies in detail:
+
+https://bughunters.google.com/about/rules/other/code-of-conduct-for-our-vulnerability-reward-programs
+
+Please consider this a formal warning. We value your contributions and hope to see them continue, but we require that all future interactions from you are in full compliance with the Code of Conduct. Further violations will result in additional enforcement action, up to and including permanent exclusion from all Google VRPs.
+
+We expect that you will adjust your approach accordingly.
+
+Sincerely,
+Google Bug Hunters team
+
+mr.gullable2@gmail.com Jul 10, 2026 | 13:05 | #20
+So that just go one way or both cause if anyone needs a warning or ban it
+the traige causing the issue and the ai bots on auto close for picking.
+You've taken 30 reports from me and used several 
